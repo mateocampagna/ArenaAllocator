@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/mateo/Escritorio/code/arena-allocator/build",
+  "command": "/usr/bin/clang  -I/home/mateo/Escritorio/code/arena-allocator/include -g -std=gnu11 -o CMakeFiles/arena-allocator.dir/src/arena.c.o -c /home/mateo/Escritorio/code/arena-allocator/src/arena.c",
+  "file": "/home/mateo/Escritorio/code/arena-allocator/src/arena.c",
+  "output": "CMakeFiles/arena-allocator.dir/src/arena.c.o"
+},
+{
+  "directory": "/home/mateo/Escritorio/code/arena-allocator/build",
+  "command": "/usr/bin/clang  -I/home/mateo/Escritorio/code/arena-allocator/include -g -std=gnu11 -o CMakeFiles/arena-allocator.dir/src/main.c.o -c /home/mateo/Escritorio/code/arena-allocator/src/main.c",
+  "file": "/home/mateo/Escritorio/code/arena-allocator/src/main.c",
+  "output": "CMakeFiles/arena-allocator.dir/src/main.c.o"
+}
+]

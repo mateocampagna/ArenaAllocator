@@ -1,0 +1,1 @@
+/usr/bin/clang -g -Xlinker --dependency-file=CMakeFiles/arena-allocator.dir/link.d "CMakeFiles/arena-allocator.dir/src/arena.c.o" "CMakeFiles/arena-allocator.dir/src/main.c.o" -o arena-allocator
