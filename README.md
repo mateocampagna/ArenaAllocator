@@ -51,7 +51,3 @@ Refer to `include/arena.h` for the public API and `src/main.c` for usage example
 ## License
 
 Educational project. Use freely for learning purposes.
-
-## Author
-
-mateocampagna
