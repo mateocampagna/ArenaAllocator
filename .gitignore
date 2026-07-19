@@ -27,6 +27,7 @@ CMakeUserPresets.json
 # Executables
 *.exe
 *.out
+arena-allocator
 
 # IDEs and editors
 .vscode/
@@ -34,7 +35,10 @@ CMakeUserPresets.json
 *.swp
 *.swo
 *~
+.sublime-project
+.sublime-workspace
 
-# macOS / Windows
+# OS-specific
 .DS_Store
 Thumbs.db
+.directory
