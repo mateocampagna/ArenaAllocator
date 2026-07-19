@@ -1,3 +1,0 @@
-/home/mateo/Escritorio/code/arena-allocator/build/CMakeFiles/arena-allocator.dir
-/home/mateo/Escritorio/code/arena-allocator/build/CMakeFiles/edit_cache.dir
-/home/mateo/Escritorio/code/arena-allocator/build/CMakeFiles/rebuild_cache.dir
